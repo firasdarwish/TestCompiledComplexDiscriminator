@@ -1,0 +1,6 @@
+@TestCompiledComplexDiscriminator_HostAddress = http://localhost:5169
+
+GET {{TestCompiledComplexDiscriminator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
